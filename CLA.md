@@ -91,5 +91,6 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL YOU BE LIABL
 **Us**
 
 - **Name:** Infinibay LLC (a Wyoming limited liability company)
+- **Address:** 30 N Gould St Ste R, Sheridan, WY 82801, United States
 - **Website:** https://www.infinibay.net
 - **Email:** contact@infinibay.net
